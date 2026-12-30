@@ -1,3 +1,11 @@
+/*
+    Problem Code- 25A
+    Problem Name- IQ test
+    Problem Link- https://codeforces.com/problemset/problem/25/A
+    Description- Bob is preparing to pass IQ test. The most frequent task in this test is to find out which one of the given n numbers differs from the others. Bob 
+    observed that one number usually differs from the others in evenness. Help Bob — to check his answers, he needs a program that among the given n numbers 
+    finds one that is different in evenness.
+*/
 #include <bits/stdc++.h>
 using namespace std;
 using ll = long long;
